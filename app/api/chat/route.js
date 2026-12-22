@@ -1,6 +1,5 @@
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-
 import { NextResponse } from "next/server";
 import { searchQdrant } from "@/lib/qdrant";
 import { buildSystemPrompt } from "@/lib/prompt";
